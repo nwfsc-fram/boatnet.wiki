@@ -1,22 +1,27 @@
 ## Roadmap
 
-OTS
+## Projects
+- Observer Web
+- Observer Electron
+- Survey Cutter
+- Survey FPC
+- Survey Hook Matrix
 
-Observer Trips
-Survey Cutter
+## Common Screen
+- [Login](Login)
+- [Catch](Catch)
+- [Weights & Counts](WeightsCounts)
+- [Specimens](Specimens)
 
-Survey FPC
-Survey Hook Matrix
+## OTS Screens
+- [Trips](OtsTrips)
+- [Vessels](OtsVessel)
 
 ## Backdeck Screens
-- [Login](Login)
 - [Trips](Trips)
 - [Trip Details](TripDetails)
 - [Hauls](Hauls)
 - [Haul Details](HaulDetails)
-- [Catch](Catch)
-- [Weights & Counts](WeightsCounts)
-- [Specimens](Specimens)
 - [Logbook Mode](LogbookMode)
 - [Tally](Tally)
 - [QA/QC](QAQC)
