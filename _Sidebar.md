@@ -9,6 +9,7 @@ Survey FPC
 Survey Hook Matrix
 
 ## Screens
+- [Login](Login)
 - [Trips](Trips)
 - [Trip Details](TripDetails)
 - [Hauls](Hauls)
@@ -20,3 +21,4 @@ Survey Hook Matrix
 - [Tally](Tally)
 - [QA/QC](QAQC)
 - [External Backup](ExternalBackup)
+- [Serial Port Manager](SerialPortManager)
