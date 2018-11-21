@@ -10,10 +10,10 @@ Survey Hook Matrix
 
 ## Screens
 - [Trips](Trips)
-- [Trip Details](Trip Details)
+- [Trip Details](TripDetails)
 - [Hauls](Hauls)
-- [Haul Details](Haul Details)
+- [Haul Details](HaulDetails)
 - [Catch](Catch)
-- [Weights Counts](Weights Counts)
+- [Weights Counts](WeightsCounts)
 - [Specimens](Specimens)
-- [Logbook Mode](Logbook Mode)
+- [Logbook Mode](LogbookMode)
