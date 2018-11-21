@@ -13,7 +13,7 @@
 - [Weights & Counts](WeightsCounts)
 - [Specimens](Specimens)
 
-## OTS Screens
+## Observer Trip Selection (OTS) Screens
 - [Trips](OtsTrips)
 - [Vessels](OtsVessel)
 
