@@ -1,3 +1,3 @@
 Welcome to the boatnet wiki!
 
-[Catch]
+[Catch](catch)
