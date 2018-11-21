@@ -7,7 +7,7 @@
 - Survey FPC
 - Survey Hook Matrix
 
-## Common Screen
+## Common Screens
 - [Login](Login)
 - [Catch](Catch)
 - [Weights & Counts](WeightsCounts)
