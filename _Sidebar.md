@@ -16,6 +16,9 @@
 ## Observer Trip Selection (OTS) Screens
 - [Trips](OtsTrips)
 - [Vessels](OtsVessel)
+- [User Preferences](OtsUserPreferences)
+- [Users](OtsManageUsers)
+- [Permits](OtsPermits)
 
 ## Backdeck Screens
 - [Trips](Trips)
