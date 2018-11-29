@@ -18,7 +18,7 @@ of discard tallies: Market, Regulatory, Predation, and Drop.
 
 ## Initial Screen
 
-![InitialScreenOnLeftHand](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/observer/tally_add_tally_choose_DR.png)
+![InitialScreenOnLeftHand](../blob/master/img/wiki/observer/tally_add_tally_choose_DR.png)
 
 There are four sections in the tally screen:
 * A standard navigation and title bar at the top
