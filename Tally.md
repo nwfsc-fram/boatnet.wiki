@@ -1,5 +1,3 @@
-# Tally Screen Design Notes
-
 A prototype of the tally screen was developed in late 2017 using PyQt and
 extensively reviewed by the Newport Observer Team (Eric Brasseur,
 Jason Eibner, and Ryan Schama).
