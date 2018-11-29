@@ -24,6 +24,7 @@
 - [Permits](OtsPermits)
 - [Permit Details](OtsPermitDetails)
 - [Ots Management](OtsManagement)
+- [MessageEdit](OtsMessageEdit)
 
 ## Backdeck Screens
 - [Trips](Trips)
