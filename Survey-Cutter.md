@@ -1,5 +1,6 @@
 
 ## Home Screen
+The home screen contains navigation to primary functions within the application to include Hauls, Catch, and Validations.
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_home_screen.png)
 
 ## Hauls Screen
