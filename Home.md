@@ -16,9 +16,9 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 There are a number of projects within boatnet, for both our scientific surveys and our observers.  A project is an application.  The different projects include:
 
 ### Surveys
-* **FPC**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
-* **[Cutter](https://github.com/nwfsc-fram/boatnet/wiki/SurveyFPC)**- Software built for ruggedized laptops and tablets used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
-* **Hook Matrix** - Software built for ruggedized tablets specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
+* **[FPC](https://github.com/nwfsc-fram/boatnet/wiki/Survey-FPC)**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
+* **[Cutter](https://github.com/nwfsc-fram/boatnet/wiki/Survey-Cutter)**- Software built for ruggedized laptops and tablets used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
+* **[Hook Matrix](https://github.com/nwfsc-fram/boatnet/wiki/Survey-Hook-Matrix)** - Software built for ruggedized tablets specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
 
 ### Observer
 * **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
