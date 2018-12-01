@@ -13,7 +13,7 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 * PouchDB
 
 ## Projects
-There are a number of applications/projects within boatnet, for both our scientific surveys and our observers as follows:
+There are a number of projects within boatnet, for both our scientific surveys and our observers.  A project is an application and these include:
 
 ### Surveys
 * **FPC**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
