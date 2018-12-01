@@ -24,4 +24,10 @@ There are a number of applications/projects within boatnet, for both our scienti
 * **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
 * **Observer Electron** - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment.
 
+However these different projects are build using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications:
+
+|Common Module|Survey FPC|Survey Cutter Station|Survey Hook Matrix|Observer Web|Observer Electron|
+|-------------|-------------|-------------|-------------|-------------|-------------|
+
+
 # Requirements
