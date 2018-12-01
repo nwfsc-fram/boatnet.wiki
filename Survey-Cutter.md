@@ -8,6 +8,7 @@ The hauls screen is where a user selects the active haul by double clicking the 
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_haul_selection_screen.png)
 
 ## Catch Screen
+The user identifies which species are caught for a given haul by selecting possible species from the left list and adding those to the right tree table.  Species are selected by double clicking them or by highlighting them and then clicking Add Species.
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_catch_screen.png)
 
 ## Counts & Weights Screen
