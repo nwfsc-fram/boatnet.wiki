@@ -44,8 +44,8 @@ These different projects are built using common modules to the maximum extent po
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Trips|||||x|
 |Trip Details|||||x|
-|Hauls||x|x||x|
-|Haul Details|||||x|
+|Hauls|x|x|x||x|
+|Haul Details|x||||x|
 |Catch||x|||x|
 |Counts & Weights||x|||x|
 |Drops|||x|||
