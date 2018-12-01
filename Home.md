@@ -16,7 +16,7 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 There are a number of applications/projects within boatnet, for both our scientific surveys and our observers as follows:
 
 ## Surveys
-* **FPC**- software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
+* **FPC**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
 * **Cutter Station**- Software built for ruggedized laptops and tablets used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
 * **Hook Matrix** - Software built for ruggedized tablets specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
 
