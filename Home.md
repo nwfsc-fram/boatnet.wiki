@@ -39,9 +39,9 @@ It is also useful to understand the different classes of users and which applica
 |Observer Providers||||x||
 |Observers|||||x|
 
+### Common Modules Usage
 These different projects are built using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications:
 
-### Common Modules Usage
 |Common Module|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Trips|||||x|
