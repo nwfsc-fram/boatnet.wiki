@@ -13,7 +13,7 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 * PouchDB
 
 ## Projects
-There are a number of projects within boatnet, for both our scientific surveys and our observers.  A project is an application and these include:
+There are a number of projects within boatnet, for both our scientific surveys and our observers.  A project is an application.  The different projects include:
 
 ### Surveys
 * **FPC**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
@@ -27,6 +27,8 @@ There are a number of projects within boatnet, for both our scientific surveys a
 The Observer Web is built using Progressive Web Application (PWA) technologies.  If and when PWAs can support file system, serial port, and bluetooth access we will then merge the Observer Electron project into the Observer Web project.
 
 ### Projects and Users
+It is also useful to understand the different classes of users and which applications those users will be using.  This is shown below.
+
 |Users|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Survey FPCs|x|||||
