@@ -3,9 +3,9 @@
 ## Projects
 - [Observer Web](ObserverWeb)
 - [Observer Electron](ObserverElectron)
-- [Survey FPC](SurveyFPC)
-- [Survey Cutter](SurveyCutter)
-- [Survey Hook Matrix](SurveyHookMatrix)
+- [Survey FPC](Survey-FPC)
+- [Survey Cutter](Survey-Cutter)
+- [Survey Hook Matrix](Survey-Hook-Matrix)
 
 ## Common Screens
 - [Login](Login)
