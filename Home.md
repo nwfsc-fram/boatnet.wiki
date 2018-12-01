@@ -29,6 +29,17 @@ However these different projects are build using common modules to the maximum e
 ### Common Modules Usage
 |Common Module|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|-------------|-------------|-------------|-------------|-------------|
+|Trips||||||
+|Trip Details||||||
+|Hauls||||||
+|Haul Details||||||
+|Catch||||||
+|Counts & Weight||||||
+|Specimens||||||
+|Special Projects||||||
+|Validations||||||
+|Serial Port Manager||||||
+
 
 
 # Requirements
