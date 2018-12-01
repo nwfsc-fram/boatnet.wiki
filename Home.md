@@ -34,12 +34,14 @@ However these different projects are build using common modules to the maximum e
 |Hauls||x|x||x|
 |Haul Details|||||x|
 |Catch||x|||x|
-|Counts & Weight||x|||x|
+|Counts & Weights||x|||x|
 |Specimens||x|||x|
 |Special Projects||x|||x|
 |Validations|x|x|x||x|
 |Serial Port Manager|x|x|x||x|
-
+|Waypoints|x|||||
+|Reports|x|||||
+|Settings|x|x|x|x|x|x|
 
 
 # Requirements
