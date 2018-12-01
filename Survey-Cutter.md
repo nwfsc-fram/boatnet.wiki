@@ -4,7 +4,7 @@ The home screen contains navigation to primary functions within the application 
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_home_screen.png)
 
 ## Hauls Screen
-The hauls screen is where a user selects the active haul by double clicking the haul row or by single clicking and then clicking select.
+The hauls screen is where a user selects the active haul by double clicking the haul row or by single clicking and then clicking Select Haul.
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_haul_selection_screen.png)
 
 ## Catch Screen
