@@ -1,4 +1,4 @@
-Welcome to the boatnet wiki!  This wiki is used for capturing the Roadmap and Requirements for this project.
+Welcome to the boatnet wiki!  This wiki is used for capturing the roadmap, overview, and requirements for this project.
 
 # [Roadmap](Roadmap)
 
