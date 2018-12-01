@@ -20,3 +20,25 @@
 
 ### Age Weight Mode - Ovaries/etc Tab
 ![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_specimens_screen_age_weight_mode_ovaries_tab.png)
+
+## Special Projects Screen
+### Tag Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_tag_item.png)
+
+### Value Item 
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_value_item.png)
+
+### Sex Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_sex_item.png)
+
+### Macroscopic Maturity Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_maturity_item.png)
+
+### Photograph Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_photograph_item.png)
+
+### Salmon Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_salmon_item.png)
+
+### Coral Item
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/survey/survey_trawl_cutter_special_actions_screen_coral_item.png)
