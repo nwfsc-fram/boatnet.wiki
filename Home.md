@@ -28,6 +28,7 @@ These different projects are built using common modules to the maximum extent po
 
 ### Projects and Users
 |Users|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Survey FPCs|x|||||
 |Survey Biologists||x|x|||
 |Observer Staff||||x||
