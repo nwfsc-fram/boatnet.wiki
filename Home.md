@@ -17,8 +17,8 @@ There are a number of applications/projects within boatnet, for both our scienti
 
 ## Surveys
 * **FPC**- software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
-* **Cutter Station**- Software used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
-* **Hook Matrix** - Software specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
+* **Cutter Station**- Software built for ruggedized laptops and tablets used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
+* **Hook Matrix** - Software built for ruggedized tablets specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
 
 ## Observer
 * **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
