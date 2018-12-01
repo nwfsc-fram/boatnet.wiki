@@ -27,7 +27,7 @@ There are a number of applications/projects within boatnet, for both our scienti
 However these different projects are build using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications:
 
 |Common Module|Survey FPC|Survey Cutter Station|Survey Hook Matrix|Observer Web|Observer Electron|
-||FPC|Cutter Station|Hook Matrix|Web|Electron|
+| |FPC|Cutter Station|Hook Matrix|Web|Electron|
 
 |-------------|-------------|-------------|-------------|-------------|-------------|
 
