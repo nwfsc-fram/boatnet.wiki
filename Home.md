@@ -14,12 +14,12 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 There are a number of applications within boatnet, for both our scientific surveys and our observers as follows:
 
 ## Surveys
-* FPC
-* Cutter Station
-* Hook Matrix
+* FPC - software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
+* Cutter Station - Software used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
+* Hook Matrix - Software specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
 
 ## Observer
-* Observer Web
-* Observer Electron
+* Observer Web - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
+* Observer Electron - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment.
 
 # Requirements
