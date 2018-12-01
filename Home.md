@@ -14,12 +14,12 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 There are a number of applications within boatnet, for both our scientific surveys and our observers as follows:
 
 ## Surveys
-### FPC
-### Cutter Station
-### Hook Matrix
+* FPC
+* Cutter Station
+* Hook Matrix
 
 ## Observer
-### Observer Web
-### Observer Electron
+* Observer Web
+* Observer Electron
 
 # Requirements
