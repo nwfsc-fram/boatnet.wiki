@@ -36,6 +36,7 @@ However these different projects are build using common modules to the maximum e
 |Catch||x|||x|
 |Counts & Weights||x|||x|
 |Drops|||x|||
+|Hooks|||x|||
 |Specimens||x|||x|
 |Special Projects||x|||x|
 |Validations|x|x|x||x|
