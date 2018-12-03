@@ -44,18 +44,18 @@ These different projects are built using common modules to the maximum extent po
 
 |Common Module|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Trips|||||x|
-|Trip Details|||||x|
-|Hauls|x|x|x||x|
-|Haul Details|x||||x|
-|Catch||x|||x|
-|Counts & Weights||x|||x|
-|Drops|||x|||
-|Hooks|||x|||
-|Specimens||x|||x|
-|Special Projects||x|||x|
-|Validations|x|x|x||x|
-|Serial Port Manager|x|x|x||x|
-|Waypoints|x|||||
-|Reports|x|||||
-|Settings|x|x|x|x|x|x|
+|[Trips](Trips)|||||x|
+|[Trip Details](Trip-Details)|||||x|
+|[Hauls](Hauls)|x|x|x||x|
+|[Haul Details](Haul-Details)|x||||x|
+|[Catch](Catch)||x|||x|
+|[Counts & Weights](Counts-and-Weights)||x|||x|
+|[Drops](Drops)|||x|||
+|[Hooks](Hooks)|||x|||
+|[Specimens](Specimens)||x|||x|
+|[Special Projects](Special-Projects)||x|||x|
+|[Validations](Validations)|x|x|x||x|
+|[Serial Port Manager](Serial-Port-Manager)|x|x|x||x|
+|[Waypoints](Waypoints)|x|||||
+|[Reports](Reports)|x|||||
+|[Settings](Settings)|x|x|x|x|x|x|
