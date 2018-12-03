@@ -1,6 +1,4 @@
-Welcome to the boatnet wiki!  This wiki is used for capturing the [Roadmap](#roadmap), [Overview](#overview), and [Requirements](#requirements) for this project.
-
-# [Roadmap](Roadmap)
+Welcome to the boatnet wiki!  This wiki is used for capturing the [Overview](#overview), [Requirements](#requirements), and [Roadmap](#roadmap) for this project.
 
 # Overview
 Boatnet is a NOAA Fisheries at-sea field data collection capability for both scientific research surveys (fisheries independent data) and observer-covered commercial fishing trips (fisheries dependent data). Over the past few years, our team ([NWFSC/FRAM Data Team](https://www.nwfsc.noaa.gov/about/org-chart/index_generate.cfm#fram)) has built a number of software applications to support both of these groups of users, only to realize that they are basically collecting the same information and that we should really consolidate the application development into a common, modernized field architecture.  That common field architecture is boatnet.  The main technical components of this architecture include:
@@ -59,3 +57,5 @@ These different projects are built using common modules to the maximum extent po
 |[Waypoints](Waypoints)|x|||||
 |[Reports](Reports)|x|||||
 |[Settings](Settings)|x|x|x|x|x|x|
+
+# [Roadmap](Roadmap)
