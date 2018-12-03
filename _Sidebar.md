@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## [Overview](wiki#overview)
+## [Overview](#overview)
 
 ## [Requirements](Requirements)
 
