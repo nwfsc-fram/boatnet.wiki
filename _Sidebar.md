@@ -28,11 +28,11 @@
 
 ## Backdeck Screens
 - [Trips](Trips)
-- [Trip Details](TripDetails)
+- [Trip Details](Trip-Details)
 - [Hauls](Hauls)
-- [Haul Details](HaulDetails)
-- [Logbook Mode](LogbookMode)
+- [Haul Details](Haul-Details)
+- [Logbook Mode](Logbook-Mode)
 - [Tally](Tally)
 - [QA/QC](QAQC)
-- [External Backup](ExternalBackup)
-- [Serial Port Manager](SerialPortManager)
+- [External Backup](External-Backup)
+- [Serial Port Manager](Serial-Port-Manager)
