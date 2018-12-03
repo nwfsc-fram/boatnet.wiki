@@ -58,4 +58,8 @@ These different projects are built using common modules to the maximum extent po
 |[Reports](Reports)|x|||||
 |[Settings](Settings)|x|x|x|x|x|x|
 
+The backdeck screen tie together as follows:
+
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/screens.png)
+
 # [Roadmap](Roadmap)
