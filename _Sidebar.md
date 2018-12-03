@@ -15,7 +15,7 @@
 
 ## Observer Trip Selection (OTS) Screens
 - [Trips](OtsTrips)
-- [Trip Details](OtsTripDetails)
+- [Trip Details](Trip-Details)
 - [Vessels](OtsVessel)
 - [Vessel Details](OtsVesselDetails)
 - [User Preferences](OtsUserPreferences)
