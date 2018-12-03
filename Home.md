@@ -39,8 +39,8 @@ It is also useful to understand the different classes of users and which applica
 |Observer Providers||||x||
 |Observers|||||x|
 
-### Common Modules Usage
-These different projects are built using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications:
+# Requirements
+These different projects are built using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications.  Clicking on each module 
 
 |Common Module|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
@@ -59,6 +59,3 @@ These different projects are built using common modules to the maximum extent po
 |Waypoints|x|||||
 |Reports|x|||||
 |Settings|x|x|x|x|x|x|
-
-
-# Requirements
