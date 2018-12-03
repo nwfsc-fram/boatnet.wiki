@@ -9,7 +9,7 @@ The Haul Details screen is where a user capture details about a given haul.  Spe
 
 # Haul End
 ## Boatnet
-![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/haul_details_screen_end.png)
+![](https://github.com/nwfsc-fram/boatnet/blob/master/img/wiki/haul_details_screen_end_.png)
 
 ## OPTECS
 
