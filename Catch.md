@@ -1,3 +1,5 @@
+The catch screen is used to capture which species were collected for a giving haul or fishing operation.  Users can search for species that were caught and then add them to a list.  They can also indicate if they have a mix of species that they do not want to disaggregate, and then they can subsequently weigh baskets of that mix.
+
 # Boatnet
 
 ## Survey - Trawl
