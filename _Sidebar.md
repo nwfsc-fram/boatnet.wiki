@@ -6,13 +6,6 @@
 
 ## [Roadmap](https://github.com/nwfsc-fram/boatnet/wiki#roadmap)
 
-## Projects
-- [Observer Web](ObserverWeb)
-- [Observer Electron](ObserverElectron)
-- [Survey FPC](Survey-FPC)
-- [Survey Cutter](Survey-Cutter)
-- [Survey Hook Matrix](Survey-Hook-Matrix)
-
 ## Observer Trip Selection (OTS) Screens
 - [Login](Login)
 - [Trips](OtsTrips)
