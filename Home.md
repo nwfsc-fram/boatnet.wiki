@@ -25,7 +25,7 @@ There are a number of projects within boatnet, for both our scientific surveys a
 The Observer Web is built using Progressive Web Application (PWA) technologies.  If and when PWAs can support file system, serial port, and bluetooth access we will then merge the Observer Electron project into the Observer Web project.
 
 ### Projects and Users
-It is also useful to understand the different classes of users and which applications those users will be using.  This is shown below.
+It is useful to understand the different classes of users and which applications those users will be using.  This is shown below.
 
 |Users|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
