@@ -40,26 +40,26 @@ It is useful to understand the different classes of users and which applications
 # Requirements
 These different projects are built using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications.  Clicking on each module shows screenshots and the functionality/performance requirements for that module.
 
-|Module|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|[Trips](Trips)|||||x|
-|[Trip Details](Trip-Details)|||||x|
-|[Hauls](Hauls)|x|x|x||x|
-|[Haul Details](Haul-Details)|x||||x|
-|[Logbook Mode](Logbook-Mode)|||||x|
-|[Catch](Catch)||x|||x|
-|[Tally](Tally)|||||x|
-|[Counts & Weights](Counts-and-Weights)||x|||x|
-|[Drops](Drops)|||x|||
-|[Hooks](Hooks)|||x|||
-|[Specimens](Specimens)||x|||x|
-|[Special Projects](Special-Projects)||x|||x|
-|[Validations](Validations)|x|x|x||x|
-|[Serial Port Manager](Serial-Port-Manager)|x|x|x||x|
-|[Waypoints](Waypoints)|x|||||
-|[Reports](Reports)|x|||||
-|[Settings](Settings)|x|x|x|x|x|x|
-|[External Backup](External-Backup)|||||x|
+|Module|Survey<br>FPC|Survey Trawl<br>Cutter Station|Survey Hook & Line<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|[Trips](Trips)||||||x|
+|[Trip Details](Trip-Details)||||||x|
+|[Hauls](Hauls)|x|x|x|x||x|
+|[Haul Details](Haul-Details)|x|||||x|
+|[Logbook Mode](Logbook-Mode)||||||x|
+|[Catch](Catch)||x||||x|
+|[Tally](Tally)||||||x|
+|[Counts & Weights](Counts-and-Weights)||x||||x|
+|[Drops](Drops)||||x|||
+|[Hooks](Hooks)||||x|||
+|[Specimens](Specimens)||x|x|||x|
+|[Special Projects](Special-Projects)||x|x|||x|
+|[Validations](Validations)|x|x|x|x||x|
+|[Serial Port Manager](Serial-Port-Manager)|x|x|x|x||x|
+|[Waypoints](Waypoints)|x||||||
+|[Reports](Reports)|x||||||
+|[Settings](Settings)|x|x|x|x|x|x|x|
+|[External Backup](External-Backup)||||||x|
 
 The backdeck screens are connected as follows:
 
