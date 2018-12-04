@@ -59,6 +59,7 @@ These different projects are built using common modules to the maximum extent po
 |[Waypoints](Waypoints)|x|||||
 |[Reports](Reports)|x|||||
 |[Settings](Settings)|x|x|x|x|x|x|
+|[External Backup](External-Backup)|||||x|
 
 The backdeck screens are connected as follows:
 
