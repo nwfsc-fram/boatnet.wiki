@@ -27,15 +27,15 @@ The Observer Web is built using Progressive Web Application (PWA) technologies. 
 ### Projects and Users
 It is useful to understand the different classes of users and which applications those users will be using.  This is shown below.
 
-|Users|Survey<br>FPC|Survey<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Survey FPCs|x|||||
-|Survey Biologists||x|x|||
-|Observer Staff||||x||
-|Captains||||x||
-|Permit Owners||||x||
-|Observer Providers||||x||
-|Observers|||||x|
+|Users|Survey<br>FPC|Survey Trawl<br>Cutter Station|Survey Hook & Line<br>Cutter Station|Survey<br>Hook Matrix|Observer<br>Web|Observer<br>Electron|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Survey FPCs|x||||||
+|Survey Biologists||x|x|x|||
+|Observer Staff|||||x||
+|Captains|||||x||
+|Permit Owners|||||x||
+|Observer Providers|||||x||
+|Observers||||||x|
 
 # Requirements
 These different projects are built using common modules to the maximum extent possible.  The following table shows the different modules used by these five applications.  Clicking on each module shows screenshots and the functionality/performance requirements for that module.
