@@ -48,7 +48,7 @@ These different projects are built using common modules to the maximum extent po
 |[Haul Details](Haul-Details)|x||||x|
 |[Logbook Mode](Logbook-Mode)|||||x|
 |[Catch](Catch)||x|||x|
-|[Tallies](Tallies)|||||x|
+|[Tally](Tally)|||||x|
 |[Counts & Weights](Counts-and-Weights)||x|||x|
 |[Drops](Drops)|||x|||
 |[Hooks](Hooks)|||x|||
