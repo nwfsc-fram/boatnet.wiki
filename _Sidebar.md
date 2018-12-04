@@ -1,10 +1,10 @@
 ## [Home](Home)
 
-## [Overview](#overview)
+## [Overview](https://github.com/nwfsc-fram/boatnet/wiki#overview)
 
-## [Requirements](#requirements)
+## [Requirements](https://github.com/nwfsc-fram/boatnet/wiki#requirements)
 
-## [Roadmap](#roadmap)
+## [Roadmap](https://github.com/nwfsc-fram/boatnet/wiki#roadmap)
 
 ## Projects
 - [Observer Web](ObserverWeb)
