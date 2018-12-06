@@ -5,7 +5,7 @@ Our main users are observers which are biologists trained to identify fish. They
 Observers work conditions limit how they can interact with the app. Here's a list of conditions and workarounds to make it easy to use 
 
 1. **Limited Dexterity** since they are usually wearing gloves so use big buttons and limited use of drops downs
-2. Can be very **sunny **out making the screen hard to read so use high contrast and thick font weights
+2. Can be very **sunny ** out making the screen hard to read so use high contrast and thick font weights
 3. Tablet is **covered in fish guts** and goo making it hard to scroll at times. Scroll buttons are great
 
 ### Goal
