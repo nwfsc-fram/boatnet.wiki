@@ -5,8 +5,8 @@ Our main users are observers which are biologists trained to identify fish. They
 Observers work conditions limit how they can interact with the app. Here's a list of conditions and workarounds to make it easy to use 
 
 1. **Limited Dexterity** since they are usually wearing gloves so use big buttons and limited use of drops downs
-2. Can be very **sunny **out making the screen hard to read so use high contrast and thick font weights
-3. Tablet is **covered in fish guts** and goo making it hard to scroll at times. Scroll buttons are great
+2. Hard to see the screen since it's very bright out use high contrast and thick font weights
+3. Hard to scroll since the tablet is covered in fish guts and goo. Use scroll buttons instead. 
 
 ### Goal
 Enable observers to enter and edit data and also navigate to different parts of a trip and modify data. The observers spend the most time in the catch, weights and counts, and specimens screens.   
