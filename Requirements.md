@@ -11,7 +11,7 @@ Observers work conditions limit how they can interact with the app. Here's a lis
 ### Goal
 Enable observers to enter and edit data and also navigate to different parts of a trip and modify data. The observers spend the most time in the catch, weights and counts, and specimens screens.   
 
-###Main Actions
+### Main Actions
 * Edit
 * Delete
 * Add
