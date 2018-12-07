@@ -25,8 +25,8 @@ There are a number of projects within boatnet, for both our scientific surveys a
 The Observer Web is built using Progressive Web Application (PWA) technologies.  If and when PWAs can support file system, serial port, and bluetooth access we will then merge the Observer Electron project into the Observer Web project.
 
 There are two observer programs we are planning to support:
-* **WCGOP **- West Coast Ground Observer Program. These are smaller vessels with less hauls. 
-* **ASHOP **- [At Sea Hake Observer Program](https://www.nwfsc.noaa.gov/research/divisions/fram/observation/data_products/hake_processing.cfm)  The at-sea hake processing sector operates off the U.S. West Coast from the U.S./Canadian border to the Oregon/California border. It consists of large factory vessels that process catch at-sea. They target pacific hake, but can include rockfish and salmon bycatch and currently require 100% observer coverage. 
+* **West Coast Ground Observer Program** (WCGOP) These are smaller vessels with less hauls. 
+* [**At Sea Hake Observer Program**](https://www.nwfsc.noaa.gov/research/divisions/fram/observation/data_products/hake_processing.cfm) (ASHOP) This processing sector operates off the U.S. West Coast from the U.S./Canadian border to the Oregon/California border. It consists of large factory vessels that process catch at-sea. They target pacific hake, but can include rockfish and salmon bycatch. Currently the program requires 100% observer coverage. 
 
 ### Projects and Users
 It is useful to understand the different classes of users and which applications those users will be using.  This is shown below.
