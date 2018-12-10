@@ -6,7 +6,9 @@ Our main users are observers, biologists trained to identify fish. They work abo
 * Use high contrast and thick font weights. It can be very bright out and hard to see the screen.
 * Avoid using scrolling capabilities, instead use scroll buttons. It's hard to swipe when the tablet is covered in fish guts and goo. 
 * Design for different screen sizes. Most likely observers will enter information on the tablet, but the captain, debriefed, and other staff may want to view app from other devices. 
-* The app should be easy to use and similar to other applications on other phones
+* The app should be easy to use and similar to other applications observers would be familiar with
 
 ### Goal
 Enable observers to enter and edit, delete, add, and navigate to data within any part of the trip module. Observers spend the most time in the catch, weights and counts, and specimens screens.   
+
+Reduce amount of training needed to become familiar with the application.
