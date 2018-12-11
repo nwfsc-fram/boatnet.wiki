@@ -1,5 +1,5 @@
 ### User Profile
-Our main users are observers, biologists trained to identify fish. They work aboard commercial fishing boats making notes about the fish caught. They sign up for 3-12 month stints and have the option of coming back to the program. New observers are constantly joining the program and training sessions are held throughout the year teaching them how to use the app to collect data. Familiar with using a smart phone
+Our main users are observers, biologists trained to identify fish. They work aboard commercial fishing boats making notes about the fish caught. They sign up for 3-12 month stints and have the option of coming back to the program. New observers are constantly joining the program and training sessions are held throughout the year. Familiar with using a smart phone
 
 ### Requirements
 * Use large buttons and avoid drop downs since observers are usually wearing gloves and have limited dexterity. 
