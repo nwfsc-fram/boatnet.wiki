@@ -13,8 +13,10 @@ Enable observers to enter and edit, delete, add, and navigate to data within any
 
 Reduce amount of training needed to become familiar with the application.
 
-### Form Design Resources
-* [Interesting article](https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/)
-* [Video](https://www.youtube.com/watch?v=hPS7LUW7SlA)
-* [Another article](https://uxplanet.org/mobile-form-usability-2279f672917d)
-* [Book](https://www.amazon.com/Web-Form-Design-Filling-Blanks-ebook/dp/B004VFUP2I/ref=cm_cr_arp_d_product_top?ie=UTF8)
+### Resources
+* [Smashing form design article](https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/)
+* [UX planet form design article](https://uxplanet.org/mobile-form-usability-2279f672917d)
+* [TedX Form Design video](https://www.youtube.com/watch?v=hPS7LUW7SlA)
+* [Form design book](https://www.amazon.com/Web-Form-Design-Filling-Blanks-ebook/dp/B004VFUP2I/ref=cm_cr_arp_d_product_top?ie=UTF8)
+* [Responsive Web Design A List Apart](https://alistapart.com/article/responsive-web-design)
+* [Google's responsive design info](https://developers.google.com/web/fundamentals/design-and-ux/responsive/)
