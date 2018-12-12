@@ -13,7 +13,7 @@ Enable observers to enter and edit, delete, add, and navigate to data within any
 
 Reduce amount of training needed to become familiar with the application.
 
-### Form Design Notes
+### Form Design Resources
 * [Interesting article](https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/)
 * [Video](https://www.youtube.com/watch?v=hPS7LUW7SlA)
 * [Another article](https://uxplanet.org/mobile-form-usability-2279f672917d)
