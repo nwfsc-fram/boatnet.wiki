@@ -14,7 +14,7 @@ Enable observers to enter and edit, delete, add, and navigate to data within any
 Reduce amount of training needed to become familiar with the application.
 
 ### Form Design Notes
-* [Interesting article] (https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/)
+* [Interesting article](https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/)
 * [Video](https://www.youtube.com/watch?v=hPS7LUW7SlA)
-* [Another article] (https://uxplanet.org/mobile-form-usability-2279f672917d)
-* [Book] (https://www.amazon.com/Web-Form-Design-Filling-Blanks-ebook/dp/B004VFUP2I/ref=cm_cr_arp_d_product_top?ie=UTF8)
+* [Another article](https://uxplanet.org/mobile-form-usability-2279f672917d)
+* [Book](https://www.amazon.com/Web-Form-Design-Filling-Blanks-ebook/dp/B004VFUP2I/ref=cm_cr_arp_d_product_top?ie=UTF8)
