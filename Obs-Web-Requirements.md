@@ -12,3 +12,10 @@ Our main users are observers, biologists trained to identify fish. They work abo
 Enable observers to enter and edit, delete, add, and navigate to data within any part of the trip module. Observers spend the most time in the catch, weights and counts, and specimens screens.   
 
 Reduce amount of training needed to become familiar with the application.
+
+### Form Design Notes
+https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/
+https://www.youtube.com/watch?v=hPS7LUW7SlA 
+https://uxplanet.org/mobile-form-usability-2279f672917d 
+
+https://www.amazon.com/Web-Form-Design-Filling-Blanks-ebook/dp/B004VFUP2I/ref=cm_cr_arp_d_product_top?ie=UTF8 
