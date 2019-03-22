@@ -5,7 +5,7 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 
 ## Architecture Technical Components
 * NodeJS
-* Angular
+* Vuejs
 * Electron
 * CouchDB
 * PouchDB
