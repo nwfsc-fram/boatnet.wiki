@@ -20,7 +20,7 @@ There are a number of projects within boatnet, for both our scientific surveys a
 
 ### Observer
 * **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
-* [**Observer Electron**](https://github.com/nwfsc-fram/boatnet/wiki/Observer-Electron-Requirements) - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment.
+* [**Observer Trips**](https://github.com/nwfsc-fram/boatnet/wiki/Observer-Electron-Requirements) - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment.
 
 The Observer Web is built using Progressive Web Application (PWA) technologies.  If and when PWAs can support file system, serial port, and bluetooth access we will then merge the Observer Electron project into the Observer Web project.
 
