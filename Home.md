@@ -13,16 +13,25 @@ Boatnet is a NOAA Fisheries at-sea field data collection capability for both sci
 ## Projects
 There are a number of projects within boatnet, for both our scientific surveys and our observers.  A project is an application.  The different projects include:
 
+### Observer Mobile Apps
+
 ### Surveys
 * **[FPC](https://github.com/nwfsc-fram/boatnet/wiki/Survey-FPC)**- Software used by our Field Party Chief / Chief Scientist in the vessel wheelhouse for managing the fishing operations and integrating a variety of environmental and net sensor data
 * **[Cutter](https://github.com/nwfsc-fram/boatnet/wiki/Survey-Cutter)**- Software built for ruggedized laptops and tablets used in the backdeck of the vessel for gathering specifics about the catch and specimens for fishing operations
 * **[Hook Matrix](https://github.com/nwfsc-fram/boatnet/wiki/Survey-Hook-Matrix)** - Software built for ruggedized tablets specific to our Southern California Hook & Line Survey that captures details about the fish caught on the individual gangions and effort required to catch the fish
 
 ### Observer
-* **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
-* [**Observer Trips**](https://github.com/nwfsc-fram/boatnet/wiki/Observer-Trips-Requirements) - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment.
 
-The Observer Web is built using Progressive Web Application (PWA) technologies.  If and when PWAs can support file system, serial port, and bluetooth access we will then merge the Observer Electron project into the Observer Web project.
+
+* **Observer Web** - This module contains all of the observer modules, except for the trips module, and is used by observer staff, vessel captains, permit owners, and observer providers
+  * Mobile-first modules for captains to log trips, determine Observer coverage, submit OLE declarations, and capture and 
+    submit logbook images. 
+  * Desktop-first modules for Observer Staff to manage Observer trip selection criteria/rates, debrief Observer trips, 
+    edit Boatnet lookups, and other misc Boatnet admin functionality.
+
+* [**Observer Trips**](https://github.com/nwfsc-fram/boatnet/wiki/Observer-Trips-Requirements) - Software that only contains the observer trips module, enabling deployed observers to collect fishing operations catch and specimen data in a ruggedized tablet environment. This includes OPTECS (Observer Program Technology Enhanced Collection System): A tablet application used by observers to log information about fish caught on board. Observers can record stats such as weight, count, species type, and much more. The data collected is used to estimate how many fish can be sustainably caught.
+
+The Boatnet applications are built using Progressive Web Application (PWA) technologies.  For direct file system, serial port, and bluetooth access we will be using the Electron project as required.
 
 There are two observer programs we are planning to support:
 * [**West Coast Ground Observer Program**](https://www.psmfc.org/program/west-coast-groundfish-observer-program-wcgop) (WCGOP) is a collaborative program between the Pacific States Marine Fisheries Commission (PSMFC) and the National Marine Fisheries Service (NMFS). The main goal of the WCGOP is the collection of coast wide; year-round discard rates for the groundfish fisheries of the Pacific coast of the United States. This usually involves smaller boats with less hauls. 
